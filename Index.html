@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Achadinhos do Dia | Ofertas</title>
+  <meta name="description" content="Confira os melhores achadinhos e ofertas do dia!">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topo">
+  <a href="#" class="logo">
+    <span class="logo-icon">AD</span>
+    <span>Achadinhos <b>do Dia</b></span>
+  </a>
+  <span class="topo-texto">OFERTAS TODOS OS DIAS</span>
+</header>
+
+<section class="banner">
+  <div class="banner-texto">
+    <span class="etiqueta">ACHADINHOS ESPECIAIS</span>
+    <h1>As melhores ofertas<br><strong>estão aqui!</strong></h1>
+    <p>Produtos incríveis com preços que cabem no bolso.</p>
+    <a href="#produtos" class="botao-banner">CONFERIR OFERTAS →</a>
+  </div>
+  <div class="banner-destaque">
+    <span>OFERTAS</span>
+    <strong>DO DIA!</strong>
+    <small>★ ★ ★</small>
+  </div>
+</section>
+
+<main class="conteudo" id="produtos">
+
+  <div class="titulo-secao">
+    <div>
+      <span class="subtitulo">SELEÇÃO ESPECIAL</span>
+      <h2>Achadinhos em destaque</h2>
+    </div>
+  </div>
+
+  <div class="busca">
+    <input type="search" id="pesquisa"
+      placeholder="🔎 Buscar produto...">
+  </div>
+
+  <nav class="categorias">
+    <button class="categoria ativa" data-categoria="todos">Todos</button>
+    <button class="categoria" data-categoria="Eletrônicos">Eletrônicos</button>
+    <button class="categoria" data-categoria="Casa">Casa</button>
+    <button class="categoria" data-categoria="Beleza">Beleza</button>
+    <button class="categoria" data-categoria="Moda">Moda</button>
+    <button class="categoria" data-categoria="Outros">Outros</button>
+  </nav>
+
+  <div class="grade-produtos" id="grade-produtos">
+
+    <!-- PRODUTO 1: EDITE AS INFORMAÇÕES ABAIXO -->
+    <article class="produto" data-categoria="Eletrônicos">
+      <div class="imagem-produto">
+        <span class="selo">OFERTA</span>
+        <img src="https://placehold.co/500x400/fff1df/9a4b16?text=Fone+Bluetooth"
+             alt="Fone Bluetooth">
+      </div>
+      <div class="info-produto">
+        <span class="loja">SHOPEE</span>
+        <h3>Fone Bluetooth</h3>
+        <p class="preco-antigo">De: R$ 99,90</p>
+        <p class="preco">R$ 59,90</p>
+        <a href="https://shopee.com.br/" target="_blank"
+           rel="sponsored nofollow noopener" class="botao-comprar">
+          VER OFERTA →
+        </a>
+      </div>
+    </article>
+
+    <!-- PRODUTO 2 -->
+    <article class="produto" data-categoria="Eletrônicos">
+      <div class="imagem-produto">
+        <span class="selo">OFERTA</span>
+        <img src="https://placehold.co/500x400/fff1df/9a4b16?text=Smartwatch"
+             alt="Smartwatch">
+      </div>
+      <div class="info-produto">
+        <span class="loja mercado">MERCADO LIVRE</span>
+        <h3>Smartwatch</h3>
+        <p class="preco-antigo">De: R$ 149,90</p>
+        <p class="preco">R$ 89,90</p>
+        <a href="https://mercadolivre.com.br/" target="_blank"
+           rel="sponsored nofollow noopener" class="botao-comprar">
+          VER OFERTA →
+        </a>
+      </div>
+    </article>
+
+    <!-- PRODUTO 3 -->
+    <article class="produto" data-categoria="Casa">
+      <div class="imagem-produto">
+        <span class="selo">OFERTA</span>
+        <img src="https://placehold.co/500x400/fff1df/9a4b16?text=Organizador"
+             alt="Organizador">
+      </div>
+      <div class="info-produto">
+        <span class="loja">SHOPEE</span>
+        <h3>Organizador Multiuso</h3>
+        <p class="preco-antigo">De: R$ 79,90</p>
+        <p class="preco">R$ 39,90</p>
+        <a href="https://shopee.com.br/" target="_blank"
+           rel="sponsored nofollow noopener" class="botao-comprar">
+          VER OFERTA →
+        </a>
+      </div>
+    </article>
+
+    <!-- PRODUTO 4 -->
+    <article class="produto" data-categoria="Beleza">
+      <div class="imagem-produto">
+        <span class="selo">OFERTA</span>
+        <img src="https://placehold.co/500x400/fff1df/9a4b16?text=Kit+Beleza"
+             alt="Kit de beleza">
+      </div>
+      <div class="info-produto">
+        <span class="loja mercado">MERCADO LIVRE</span>
+        <h3>Kit de Beleza</h3>
+        <p class="preco-antigo">De: R$ 89,90</p>
+        <p class="preco">R$ 49,90</p>
+        <a href="https://mercadolivre.com.br/" target="_blank"
+           rel="sponsored nofollow noopener" class="botao-comprar">
+          VER OFERTA →
+        </a>
+      </div>
+    </article>
+
+  </div>
+
+  <p id="sem-resultados" class="sem-resultados" hidden>
+    Nenhum produto encontrado.
+  </p>
+
+</main>
+
+<section class="aviso">
+  <span>💡</span>
+  <p>
+    Alguns links deste site são links de afiliados.
+    Podemos receber comissão por compras realizadas através deles,
+    sem custo adicional para você.
+  </p>
+</section>
+
+<footer>
+  <h3>Achadinhos do Dia</h3>
+  <p>As melhores ofertas em um só lugar!</p>
+  <small>© 2026 Achadinhos do Dia. Todos os direitos reservados.</small>
+</footer>
+
+<script>
+  const pesquisa = document.getElementById("pesquisa");
+  const produtos = [...document.querySelectorAll(".produto")];
+  const botoes = document.querySelectorAll(".categoria");
+  const semResultados = document.getElementById("sem-resultados");
+
+  let categoriaAtual = "todos";
+
+  function filtrar() {
+    const termo = pesquisa.value.toLowerCase();
+    let encontrados = 0;
+
+    produtos.forEach(produto => {
+      const nome = produto.querySelector("h3").textContent.toLowerCase();
+      const categoria = produto.dataset.categoria;
+
+      const correspondeNome = nome.includes(termo);
+      const correspondeCategoria =
+        categoriaAtual === "todos" || categoria === categoriaAtual;
+
+      const mostrar = correspondeNome && correspondeCategoria;
+      produto.hidden = !mostrar;
+
+      if (mostrar) encontrados++;
+    });
+
+    semResultados.hidden = encontrados !== 0;
+  }
+
+  pesquisa.addEventListener("input", filtrar);
+
+  botoes.forEach(botao => {
+    botao.addEventListener("click", () => {
+      botoes.forEach(b => b.classList.remove("ativa"));
+      botao.classList.add("ativa");
+      categoriaAtual = botao.dataset.categoria;
+      filtrar();
+    });
+  });
+</script>
+
+</body>
+</html>
